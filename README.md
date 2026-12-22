@@ -2,6 +2,10 @@
 
 A camera-based access-verification prototype combining identity comparison, local image-quality checks, liveness challenges, schedule rules, and an offline event outbox.
 
+<p align="center"><a href="docs/preview.jpg"><img width="510" src="docs/preview.jpg" alt="Mock offline kiosk blocks automatic entry and asks the visitor to wait for staff."></a></p>
+
+**Offline demo** · The kiosk requests a staff ID check when the identity service is unavailable. This mock screen uses no camera footage. [Run the policy tests](#decision-rule-tests).
+
 **Stack:** Python · FastAPI · OpenCV · MediaPipe · PyTorch · AWS Rekognition · JavaScript · SQLite
 
 [Demo guide](docs/DEMO.md) · [Decision contract](CONTRACT.md) · [Model provenance](pipeline/MODELS.md) · [Evaluation protocol](eval/PROTOCOL.md)
